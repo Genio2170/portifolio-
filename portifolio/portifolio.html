@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio | Eugenio Vany</title>
+
+<style>
+:root{
+  --bg:#0b1220;
+  --card:#111827;
+  --accent:#3b82f6;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.hero{
+  min-height:100vh;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 20px;
+  background:linear-gradient(
+    135deg,
+    #020617 0%,
+    #0b1220 40%,
+    #1e3a8a 70%,
+    #3b82f6 100%
+  );
+}
+
+.hero h1{font-size:3rem;}
+.hero p{color:var(--muted);}
+
+.btn{
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 32px;
+  border-radius:30px;
+  background:var(--accent);
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+}
+
+header{
+  position:sticky;
+  top:0;
+  height:80px;
+  font-size:20px;
+  z-index:10;
+  background:#020617;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+header span{
+  font-weight:bold;
+  color:white;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:var(--muted);
+}
+
+nav a:hover{color:white;}
+
+section:not(.hero){
+  padding:80px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+h2{margin-bottom:30px;}
+
+.sobre{
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:40px;
+  align-items:center;
+}
+
+.sobre img{
+  width:100%;
+  max-width:260px;
+  border-radius:16px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:16px;
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover{transform:translateY(-6px);}
+
+.card img{
+  width:295px;
+  height:199px;
+  margin-bottom:15px;
+  border-radius:8px;
+}
+
+footer{
+  padding:30px;
+  text-align:center;
+  color:var(--muted);
+  background:#020617;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div>
+    <h1>Eugenio Vany</h1>
+    <p>Estudante • Programador Iniciante</p>
+    <a href="#sobre" class="btn">Ver</a>
+  </div>
+</section>
+
+<header>
+  <span>Eugenio Vany</span>
+  <nav>
+    <a href="#sobre">Sobre mim</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section id="sobre">
+<h2>Sobre mim</h2>
+<div class="sobre">
+<img src="img/my.jpeg">
+<div>
+<p>Olá, chamo-me <strong>Eugenio Vany</strong>. Sou estudante e programador iniciante com interesse em tecnologia e desenvolvimento web.</p>
+<p>Desenvolvo projetos pessoais focados em soluções simples, organizadas e funcionais.</p>
+<ul style="list-style:none;padding:0;color:var(--muted);">
+<li><strong>Nome:</strong> Eugenio Vany</li>
+<li><strong>Perfil:</strong> Estudante</li>
+<li><strong>Interesses:</strong> Programação, Tecnologia</li>
+<li><strong>Objetivo:</strong> Desenvolvedor competente</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="projetos">
+<h2>Projetos</h2>
+<div class="grid">
+<div class="card"><img src="img/WhatsApp Image 2025-11-30 at 21.48.55 (1).jpeg"><h3>Sistema de Biblioteca</h3><p>Gestão de livros.</p></div>
+<div class="card"><img src="img/Captura de tela 2026-01-30 210020.png"><h3>Blog Estudantil</h3><p>Plataforma escolar.</p></div>
+<div class="card"><img src="img/Captura de tela 2026-02-02 215709.png"><h3>Blog Musical</h3><p>Design responsivo.</p></div>
+</div>
+</section>
+
+<section id="habilidades">
+<h2>Habilidades</h2>
+<div class="grid">
+<div class="card"><img src="img/python.png"><p>Python</p></div>
+<div class="card"><img src="img/HTML_CSS.webp"><p>HTML & CSS</p></div>
+<div class="card"><img src="img/logica.jpg"><p>Lógica</p></div>
+<div class="card"><img src="img/pj.png"><p>Organização</p></div>
+</div>
+</section>
+
+<section id="contato">
+<h2>Contato</h2>
+<p>Email: eugeniovany35@email.com</p>
+<p>GitHub: <a href="https://github.com/genio2170">genio2170</a></p>
+<p>Contacto: +244 925 444 764</p>
+</section>
+
+<footer>
+© 2026 • Portfólio Pessoal
+</footer>
+
+</body>
+</html>
